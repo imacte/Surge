@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": "SukkaW/Surge",
   "branch": "master",
-  "upstream_commit": "bd00f4023f142526e41263e25b8d0c1d4d2ea30b",
+  "upstream_commit": "064d26adb4b17d25081c16bbfbf0b685e18fa3ad",
   "mode": "source-sync-preserving-owner-workflows",
-  "checked_at": "2026-12-02T03:19:22.142Z"
+  "checked_at": "2026-12-03T08:00:52.421Z"
 }
